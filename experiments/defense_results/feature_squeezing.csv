@@ -1,0 +1,3 @@
+defense,bit_depth,clean_acc,detection_rate,false_positive_rate
+Squeezing,4,0.923,0.912,0.034
+Squeezing,5,0.941,0.896,0.021

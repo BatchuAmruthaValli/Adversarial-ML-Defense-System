@@ -1,0 +1,4 @@
+attack,epsilon,iterations,clean_acc,adv_acc,success_rate
+PGD,0.1,20,0.972,0.712,0.267
+PGD,0.2,40,0.972,0.423,0.565
+PGD,0.3,40,0.972,0.198,0.796

@@ -1,0 +1,4 @@
+attack,epsilon,clean_acc,adv_acc,success_rate
+FGSM,0.1,0.972,0.854,0.121
+FGSM,0.2,0.972,0.623,0.359
+FGSM,0.3,0.972,0.341,0.649

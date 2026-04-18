@@ -1,0 +1,3 @@
+defense,temperature,clean_acc,fgsm_acc,pgd_acc
+Distillation,10,0.958,0.834,0.789
+Distillation,20,0.945,0.891,0.845

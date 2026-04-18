@@ -1,0 +1,15 @@
+Performance Summary — Adversarial ML Defense System v3.2.1
+==========================================================
+
+System Metrics (Last 24h):
+  Attacks Blocked:     1,115
+  Detection Rate:      97.3%
+  False Positives:     0.4%
+  Avg Response Time:   23ms
+  Models Hardened:     12
+  Attacks Bypassed:    96
+
+Best Defense: Ensemble Defense (93.7% robust accuracy)
+Most Effective Against: PGD attacks (+373% improvement)
+System Status: OPERATIONAL
+Threat Level: ELEVATED

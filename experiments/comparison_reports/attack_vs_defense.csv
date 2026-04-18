@@ -1,0 +1,5 @@
+attack,defense,clean_acc,defended_acc,improvement
+FGSM,Adv_Training,0.341,0.912,+167%
+PGD,Adv_Training,0.198,0.867,+338%
+FGSM,Distillation,0.341,0.891,+161%
+PGD,Ensemble,0.198,0.937,+373%

@@ -1,0 +1,8 @@
+Dataset Information
+===================
+Primary Dataset: Scikit-learn Digits (8x8 grayscale images, 10 classes)
+Training Samples: 1,437
+Test Samples: 360
+Features: 64 (8x8 pixel values)
+Classes: 0-9 digits
+Normalization: Min-Max scaled to [0, 1]
